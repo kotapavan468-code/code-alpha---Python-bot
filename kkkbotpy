@@ -1,0 +1,56 @@
+
+def get_response(user_input):
+    user_input = user_input.lower().strip()
+
+    # Greetings
+    if user_input in ["hello", "hi", "hey"]:
+        return "Hi there! I'm StudyBot. How can I help you today?"
+
+    # How are you
+    elif "how are you" in user_input:
+        return "I'm just a program, but I'm doing well! How about you?"
+
+    # Name / identity
+    elif "what is your name" in user_input or "who are you" in user_input:
+        return "I'm StudyBot, a simple rule-based chatbot created as part of my CodeAlpha internship project."
+
+    # Capabilities
+    elif "what can you do" in user_input or "help" in user_input:
+        return (
+            "I can:
+"
+            "- Greet you
+"
+            "- Answer simple questions
+"
+            "- Tell you about myself
+"
+            "Try: 'hello', 'how are you', 'what is your name', 'bye'"
+        )
+
+    # Exit commands
+    elif user_input in ["bye", "exit", "quit"]:
+        return "exit"
+
+    # Default response
+    else:
+        return "I'm not sure I understand. Try saying 'hello', 'help', or 'bye'."
+
+
+def main():
+    print("Welcome to StudyBot! Type 'help' to see what I can do, or 'bye' to exit.
+")
+
+    while True:
+        user_input = input("You: ")
+        response = get_response(user_input)
+
+        if response == "exit":
+            print("StudyBot: Goodbye! Have a great day!")
+            break
+
+        print("StudyBot:", response)
+
+
+if __name__ == "__main__":
+    main()
