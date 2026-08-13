@@ -1,2 +1,2 @@
-# code-alpha---Python-bot
+# code-alpha---Python.bot
 python bot
